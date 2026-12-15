@@ -56,11 +56,4 @@ Jacobs, A. (2026). *Cognitive Drift Papers*. Reality Drift Framework.
 
 ## License
 
-This repository is distributed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license. See [LICENSE](LICENSE).
-
----
-
-*Reality Drift Framework, 2023–2026*  
-*A. Jacobs*
-
-Coherent thinking is not the same as grounded thinking.
+This repository is distributed under the Creative Commons CC BY-NC-SA 4.0 license. The framework and its supporting materials are available for others to explore, adapt, and build upon under these terms.
